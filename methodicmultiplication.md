@@ -1,4 +1,12 @@
-        # methodicmultiplication
+        # Methodic Multiplication
+        
+        ID: methodicmultiplication
+        
+        Difficulty: 1.6
+        
+        CPU Time: 2 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

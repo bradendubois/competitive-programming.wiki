@@ -1,4 +1,12 @@
-        # peasoup
+        # Pea Soup and Pancakes
+        
+        ID: peasoup
+        
+        Difficulty: 2.5
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

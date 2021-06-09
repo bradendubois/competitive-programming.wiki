@@ -1,4 +1,12 @@
-        # divideby100
+        # Divide by 100...
+        
+        ID: divideby100
+        
+        Difficulty: 4.5
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

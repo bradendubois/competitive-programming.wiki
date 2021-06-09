@@ -1,4 +1,12 @@
-        # repeatingdecimal
+        # Repeating Decimal
+        
+        ID: repeatingdecimal
+        
+        Difficulty: 3.4
+        
+        CPU Time: 2 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

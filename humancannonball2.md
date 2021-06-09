@@ -1,4 +1,12 @@
-        # humancannonball2
+        # The Amazing Human Cannonball
+        
+        ID: humancannonball2
+        
+        Difficulty: 1.4
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

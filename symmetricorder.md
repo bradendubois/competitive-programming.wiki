@@ -1,4 +1,12 @@
-        # symmetricorder
+        # Symmetric Order
+        
+        ID: symmetricorder
+        
+        Difficulty: 1.6
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

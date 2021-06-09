@@ -1,4 +1,12 @@
-        # simplicity
+        # Simplicity
+        
+        ID: simplicity
+        
+        Difficulty: 2.9
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

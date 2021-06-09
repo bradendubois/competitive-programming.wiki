@@ -1,4 +1,12 @@
-        # yinyangstones
+        # Yin and Yang Stones
+        
+        ID: yinyangstones
+        
+        Difficulty: 1.7
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

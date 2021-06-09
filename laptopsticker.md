@@ -1,4 +1,12 @@
-        # laptopsticker
+        # Laptop Sticker
+        
+        ID: laptopsticker
+        
+        Difficulty: 1.3
+        
+        CPU Time: 1 second
+        
+        Memory: 2048 MB
         
         ## Solution
         

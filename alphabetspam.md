@@ -1,4 +1,12 @@
-        # alphabetspam
+        # Alphabet Spam
+        
+        ID: alphabetspam
+        
+        Difficulty: 1.4
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

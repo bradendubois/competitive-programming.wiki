@@ -1,4 +1,12 @@
-        # janitortroubles
+        # Janitor Troubles
+        
+        ID: janitortroubles
+        
+        Difficulty: 1.4
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

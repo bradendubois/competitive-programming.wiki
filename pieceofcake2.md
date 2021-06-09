@@ -1,4 +1,12 @@
-        # pieceofcake2
+        # Piece of Cake!
+        
+        ID: pieceofcake2
+        
+        Difficulty: 1.4
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

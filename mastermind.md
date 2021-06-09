@@ -1,4 +1,12 @@
-        # mastermind
+        # Mastering Mastermind
+        
+        ID: mastermind
+        
+        Difficulty: 2.4
+        
+        CPU Time: 1 second
+        
+        Memory: 2048 MB
         
         ## Solution
         

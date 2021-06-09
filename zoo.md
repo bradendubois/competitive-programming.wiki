@@ -1,4 +1,12 @@
-        # zoo
+        # Un-bear-able Zoo
+        
+        ID: zoo
+        
+        Difficulty: 1.9
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

@@ -1,4 +1,12 @@
-        # alphabetanimals
+        # Alphabet Animals
+        
+        ID: alphabetanimals
+        
+        Difficulty: 3.5
+        
+        CPU Time: 2 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

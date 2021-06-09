@@ -1,4 +1,12 @@
-        # islandhopping
+        # Island Hopping
+        
+        ID: islandhopping
+        
+        Difficulty: 3.0
+        
+        CPU Time: 3 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

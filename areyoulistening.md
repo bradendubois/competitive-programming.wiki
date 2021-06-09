@@ -1,4 +1,12 @@
-        # areyoulistening
+        # Are You Listening?
+        
+        ID: areyoulistening
+        
+        Difficulty: 2.5
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

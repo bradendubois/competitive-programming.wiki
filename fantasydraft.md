@@ -1,4 +1,12 @@
-        # fantasydraft
+        # Fantasy Draft
+        
+        ID: fantasydraft
+        
+        Difficulty: 4.0
+        
+        CPU Time: 3 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

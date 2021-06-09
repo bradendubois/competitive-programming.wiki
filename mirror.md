@@ -1,4 +1,12 @@
-        # mirror
+        # Mirror Images
+        
+        ID: mirror
+        
+        Difficulty: 1.6
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

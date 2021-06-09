@@ -1,4 +1,12 @@
-        # helpaphd
+        # Help a PhD candidate out!
+        
+        ID: helpaphd
+        
+        Difficulty: 1.4
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

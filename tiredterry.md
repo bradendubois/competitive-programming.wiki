@@ -1,4 +1,12 @@
-        # tiredterry
+        # Tired Terry
+        
+        ID: tiredterry
+        
+        Difficulty: 3.1
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

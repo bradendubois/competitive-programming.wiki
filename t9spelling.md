@@ -1,4 +1,12 @@
-        # t9spelling
+        # T9 Spelling
+        
+        ID: t9spelling
+        
+        Difficulty: 1.6
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

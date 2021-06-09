@@ -1,4 +1,12 @@
-        # 10kindsofpeople
+        # 10 Kinds of People
+        
+        ID: 10kindsofpeople
+        
+        Difficulty: 5.4
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

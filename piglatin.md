@@ -1,4 +1,12 @@
-        # piglatin
+        # Pig Latin
+        
+        ID: piglatin
+        
+        Difficulty: 2.1
+        
+        CPU Time: 3 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

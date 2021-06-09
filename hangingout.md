@@ -1,4 +1,12 @@
-        # hangingout
+        # Hanging Out on the Terrace
+        
+        ID: hangingout
+        
+        Difficulty: 1.6
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

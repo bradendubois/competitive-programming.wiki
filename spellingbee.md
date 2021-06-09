@@ -1,4 +1,12 @@
-        # spellingbee
+        # Spelling Bee
+        
+        ID: spellingbee
+        
+        Difficulty: 2.0
+        
+        CPU Time: 3 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

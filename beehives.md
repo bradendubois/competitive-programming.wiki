@@ -1,4 +1,12 @@
-        # beehives
+        # Beehives
+        
+        ID: beehives
+        
+        Difficulty: 2.1
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

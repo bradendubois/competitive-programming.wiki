@@ -1,4 +1,12 @@
-        # thore
+        # Thore's self-esteem
+        
+        ID: thore
+        
+        Difficulty: 5.3
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

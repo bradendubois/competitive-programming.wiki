@@ -1,4 +1,12 @@
-        # babelfish
+        # Babelfish
+        
+        ID: babelfish
+        
+        Difficulty: 2.4
+        
+        CPU Time: 3 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

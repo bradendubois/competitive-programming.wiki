@@ -1,4 +1,12 @@
-        # reversebinary
+        # Reversed Binary Numbers
+        
+        ID: reversebinary
+        
+        Difficulty: 1.4
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

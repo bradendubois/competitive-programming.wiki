@@ -1,4 +1,12 @@
-        # zebrasocelots
+        # Zebras and Ocelots
+        
+        ID: zebrasocelots
+        
+        Difficulty: 3.2
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

@@ -1,4 +1,12 @@
-        # armystrengthhard
+        # Army Strength (Hard)
+        
+        ID: armystrengthhard
+        
+        Difficulty: 2.3
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

@@ -1,4 +1,12 @@
-        # froshweek
+        # Frosh Week
+        
+        ID: froshweek
+        
+        Difficulty: 5.1
+        
+        CPU Time: 3 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

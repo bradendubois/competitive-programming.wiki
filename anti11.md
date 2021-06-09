@@ -1,4 +1,12 @@
-        # anti11
+        # Ocean's Anti-11
+        
+        ID: anti11
+        
+        Difficulty: 2.6
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

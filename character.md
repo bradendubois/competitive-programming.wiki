@@ -1,4 +1,12 @@
-        # character
+        # Character Development
+        
+        ID: character
+        
+        Difficulty: 2.3
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

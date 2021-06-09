@@ -1,4 +1,12 @@
-        # towering
+        # A Towering Problem
+        
+        ID: towering
+        
+        Difficulty: 2.2
+        
+        CPU Time: 1 second
+        
+        Memory: 2048 MB
         
         ## Solution
         

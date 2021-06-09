@@ -1,4 +1,12 @@
-        # icpcawards
+        # ICPC Awards
+        
+        ID: icpcawards
+        
+        Difficulty: 1.4
+        
+        CPU Time: 1 second
+        
+        Memory: 512 MB
         
         ## Solution
         

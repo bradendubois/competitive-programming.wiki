@@ -1,4 +1,12 @@
-        # magictrick
+        # Magic Trick
+        
+        ID: magictrick
+        
+        Difficulty: 1.3
+        
+        CPU Time: 1 second
+        
+        Memory: 2048 MB
         
         ## Solution
         

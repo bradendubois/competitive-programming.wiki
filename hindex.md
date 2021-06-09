@@ -1,4 +1,12 @@
-        # hindex
+        # H-Index
+        
+        ID: hindex
+        
+        Difficulty: 3.5
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

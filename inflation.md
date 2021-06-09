@@ -1,4 +1,12 @@
-        # inflation
+        # Inflation
+        
+        ID: inflation
+        
+        Difficulty: 1.7
+        
+        CPU Time: 2 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

@@ -1,4 +1,12 @@
-        # epigdanceoff
+        # EpigDanceOff
+        
+        ID: epigdanceoff
+        
+        Difficulty: 1.9
+        
+        CPU Time: 2 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

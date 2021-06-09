@@ -1,4 +1,12 @@
-        # firefly
+        # Firefly
+        
+        ID: firefly
+        
+        Difficulty: 3.7
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

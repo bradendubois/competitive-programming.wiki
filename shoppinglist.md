@@ -1,4 +1,12 @@
-        # shoppinglist
+        # Shopping List
+        
+        ID: shoppinglist
+        
+        Difficulty: 3.8
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

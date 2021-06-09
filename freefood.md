@@ -1,4 +1,12 @@
-        # freefood
+        # Free Food
+        
+        ID: freefood
+        
+        Difficulty: 1.5
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

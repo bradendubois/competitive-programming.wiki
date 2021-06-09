@@ -1,4 +1,12 @@
-        # shatteredcake
+        # Shattered Cake
+        
+        ID: shatteredcake
+        
+        Difficulty: 1.4
+        
+        CPU Time: 6 seconds
+        
+        Memory: 1024 MB
         
         ## Solution
         

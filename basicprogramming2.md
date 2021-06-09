@@ -1,4 +1,12 @@
-        # basicprogramming2
+        # Basic Programming 2
+        
+        ID: basicprogramming2
+        
+        Difficulty: 3.4
+        
+        CPU Time: 1 second
+        
+        Memory: 1024 MB
         
         ## Solution
         

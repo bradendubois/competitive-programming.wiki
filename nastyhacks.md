@@ -1,0 +1,5 @@
+        # nastyhacks
+        
+        ## Solution
+        
+        For the inputs *r*, *e*, and *c*, *r* is not affected by advertising or costs of advertising, so the gross profit is *e* - *c*, so one can just compare this difference with *r* to check which is larger/equal.        

@@ -1,0 +1,5 @@
+        # tutorial
+        
+        ## Solution
+        
+        Just enumerate the cases for each situation. If *t* is a particularcase, compute the approximate operations this will take with a size of *n*, and whether it is less than or equal to *m*.        

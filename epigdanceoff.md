@@ -1,13 +1,13 @@
 # EpigDanceOff
 
-    ID: epigdanceoff
+ID: epigdanceoff
 
-    Difficulty: 1.9
+Difficulty: 1.9
 
-    CPU Time: 2 seconds
+CPU Time: 2 seconds
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, since each move is separated by a perfectly-vertical column of blanks, we can just read the input line by line, and keep one horizontal row representing each column (of size *M*), and increase any given spot on the line if it's a blank. At the end, any spot that found *N* blanks is a column separating two moves, and so we can output 1 + the number of blank columns found.
+For this, since each move is separated by a perfectly-vertical column of blanks, we can just read the input line by line, and keep one horizontal row representing each column (of size *M*), and increase any given spot on the line if it's a blank. At the end, any spot that found *N* blanks is a column separating two moves, and so we can output 1 + the number of blank columns found.

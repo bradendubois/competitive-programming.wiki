@@ -1,13 +1,13 @@
 # Pizza Crust
 
-    ID: pizza2
+ID: pizza2
 
-    Difficulty: 1.6
+Difficulty: 1.6
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, one can calculate the area of the cheese-area of the pizza (pi \* *C*-*R* ^ 2) divided by the area of the entire pizza (pi \* *R*^2), and scale by 100.
+For this, one can calculate the area of the cheese-area of the pizza (pi \* *C*-*R* ^ 2) divided by the area of the entire pizza (pi \* *R*^2), and scale by 100.

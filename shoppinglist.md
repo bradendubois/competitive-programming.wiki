@@ -1,13 +1,13 @@
 # Shopping List
 
-    ID: shoppinglist
+ID: shoppinglist
 
-    Difficulty: 3.8
+Difficulty: 3.8
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, if we treat each line as a *set* of items, then what everyone buys is in the *intersection of all the sets*. This can be easy depending on the language used; just output the length of this intersection, sort it and print each item.
+For this, if we treat each line as a *set* of items, then what everyone buys is in the *intersection of all the sets*. This can be easy depending on the language used; just output the length of this intersection, sort it and print each item.

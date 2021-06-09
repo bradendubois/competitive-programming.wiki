@@ -1,13 +1,13 @@
 # Spelling Bee
 
-    ID: spellingbee
+ID: spellingbee
 
-    Difficulty: 2.0
+Difficulty: 2.0
 
-    CPU Time: 3 seconds
+CPU Time: 3 seconds
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\If one treats each word as a *set* of letters, then we can check that the word's letters are a subset of the letters given. If this is true, and the length of a word is at least 4, and the first letter appears in the word, print it.
+If one treats each word as a *set* of letters, then we can check that the word's letters are a subset of the letters given. If this is true, and the length of a word is at least 4, and the first letter appears in the word, print it.

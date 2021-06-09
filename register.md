@@ -1,16 +1,16 @@
 # Primary Register
 
-    ID: register
+ID: register
 
-    Difficulty: 2.1
+Difficulty: 2.1
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\Since one can consider the registers to be similar to numbers with different bases, it 
+Since one can consider the registers to be similar to numbers with different bases, it 
 can be difficult to find some way to sum them, or do something clever, so it's easiest
 to just add 1 to the set of registers, and handle the overflow, and keep doing this until
 all the registers are at their max capacity. Straightforward.

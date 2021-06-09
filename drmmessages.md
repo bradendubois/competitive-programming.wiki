@@ -1,13 +1,13 @@
 # DRM Messages
 
-    ID: drmmessages
+ID: drmmessages
 
-    Difficulty: 1.5
+Difficulty: 1.5
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, take the string and split it in two halves; sum the values of both strings. Then, take each character (A=0, B=1, ...) and add the sum for that string to that character. Mod by 26 if necessary. Do this with both halves. Add each character-pair between the two strings, again modding by 26.
+For this, take the string and split it in two halves; sum the values of both strings. Then, take each character (A=0, B=1, ...) and add the sum for that string to that character. Mod by 26 if necessary. Do this with both halves. Add each character-pair between the two strings, again modding by 26.

@@ -1,13 +1,13 @@
 # Yin and Yang Stones
 
-    ID: yinyangstones
+ID: yinyangstones
 
-    Difficulty: 1.7
+Difficulty: 1.7
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\To balance the stones, there must be a *balanced* number of W's and B's.
+To balance the stones, there must be a *balanced* number of W's and B's.

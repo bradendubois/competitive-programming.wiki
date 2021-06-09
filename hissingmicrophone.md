@@ -1,13 +1,13 @@
 # Hissing Microphone
 
-    ID: hissingmicrophone
+ID: hissingmicrophone
 
-    Difficulty: 1.6
+Difficulty: 1.6
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\This one just looks for occurrences of the substring "ss", which can vary in difficulty by the language chosen.
+This one just looks for occurrences of the substring "ss", which can vary in difficulty by the language chosen.

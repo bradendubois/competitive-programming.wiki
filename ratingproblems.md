@@ -1,13 +1,13 @@
 # Rating Problems
 
-    ID: ratingproblems
+ID: ratingproblems
 
-    Difficulty: 1.3
+Difficulty: 1.3
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 2048 MB
+Memory: 2048 MB
 
-    ## Solution
+## Solution
 
-\For this, add up the *k* given ratings. The remaining *n-k* ratings could be (at worst) all `-3`, or (at best) `+3`, so the range is (the given ratings minus (3 \* *n-k*)) / *n* to (the given ratings plus (3 \* *n-k*)) / *n*.
+For this, add up the *k* given ratings. The remaining *n-k* ratings could be (at worst) all `-3`, or (at best) `+3`, so the range is (the given ratings minus (3 \* *n-k*)) / *n* to (the given ratings plus (3 \* *n-k*)) / *n*.

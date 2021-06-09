@@ -1,13 +1,13 @@
 # Free Food
 
-    ID: freefood
+ID: freefood
 
-    Difficulty: 1.5
+Difficulty: 1.5
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\One can create a map of a day *x*, and for every event from *s* to *t*, mark all days between (and including) these in the map as having free food. After doing this for every event, simply iterate through the map from the earliest-starting event to the last-ending event, and if there is at least one event that has marked this day, increment a running total.
+One can create a map of a day *x*, and for every event from *s* to *t*, mark all days between (and including) these in the map as having free food. After doing this for every event, simply iterate through the map from the earliest-starting event to the last-ending event, and if there is at least one event that has marked this day, increment a running total.

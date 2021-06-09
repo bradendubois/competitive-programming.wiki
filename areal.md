@@ -1,13 +1,13 @@
 # A Real Challenge
 
-    ID: areal
+ID: areal
 
-    Difficulty: 1.5
+Difficulty: 1.5
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\Since it's a square pasture, the fencing is the perimeter, which is 4 \* *side-length*, which is just the square root of the area given.
+Since it's a square pasture, the fencing is the perimeter, which is 4 \* *side-length*, which is just the square root of the area given.

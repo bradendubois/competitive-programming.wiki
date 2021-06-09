@@ -1,16 +1,16 @@
 # Islands
 
-    ID: islands3
+ID: islands3
 
-    Difficulty: 1.8
+Difficulty: 1.8
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\If this problem were looking to *maximize* the number of potential islands, this would be a pretty quick problem, of course; we can just consider each "group" of **L** tiles as its own island, and the clouds that are potentially obscuring a connection between islands can be disregarded. 
+If this problem were looking to *maximize* the number of potential islands, this would be a pretty quick problem, of course; we can just consider each "group" of **L** tiles as its own island, and the clouds that are potentially obscuring a connection between islands can be disregarded. 
 
 We're looking to *minimize*, however, so we must find a way to connect all islands that are adjacent to a cloud as one single island.
 

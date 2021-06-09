@@ -1,13 +1,13 @@
 # Character Development
 
-    ID: character
+ID: character
 
-    Difficulty: 2.3
+Difficulty: 2.3
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, the answer is in the second paragraph; it's the total number of subsets of *N* that contain at least 2 characters. In a set of size *N*, there are 2 ^ *N* subsets, so we can take that, *minus* *N* subsets that are a single character, and 1 more subset for the empty set.
+For this, the answer is in the second paragraph; it's the total number of subsets of *N* that contain at least 2 characters. In a set of size *N*, there are 2 ^ *N* subsets, so we can take that, *minus* *N* subsets that are a single character, and 1 more subset for the empty set.

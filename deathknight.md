@@ -1,13 +1,13 @@
 # Death Knight Hero
 
-    ID: deathknight
+ID: deathknight
 
-    Difficulty: 1.7
+Difficulty: 1.7
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, start a total at 0, and read in each of the string, and if it does *not* contain "CD", increment the total.
+For this, start a total at 0, and read in each of the string, and if it does *not* contain "CD", increment the total.

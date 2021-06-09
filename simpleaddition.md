@@ -1,13 +1,13 @@
 # Simple Addition
 
-    ID: simpleaddition
+ID: simpleaddition
 
-    Difficulty: 2.0
+Difficulty: 2.0
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\It's only difficult if you make it difficult. Use a language like Python and it really is just addition.
+It's only difficult if you make it difficult. Use a language like Python and it really is just addition.

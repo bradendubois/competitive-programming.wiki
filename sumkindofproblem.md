@@ -1,16 +1,16 @@
 # Sum Kind of Problem
 
-    ID: sumkindofproblem
+ID: sumkindofproblem
 
-    Difficulty: 1.6
+Difficulty: 1.6
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\Three formulas can be used for the sum of the first *N*, **positive**, **odd**, and **even** integers.
+Three formulas can be used for the sum of the first *N*, **positive**, **odd**, and **even** integers.
 - **Positive** = (*N* \* (*N* + 1)) / 2
 - **Odd** = *N* \* *N*
 - **Even** = *N* \* (*N* + 1)

@@ -1,13 +1,13 @@
 # Basketball One-on-One
 
-    ID: basketballoneonone
+ID: basketballoneonone
 
-    Difficulty: 1.7
+Difficulty: 1.7
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\Pretty straightforward, start totals for A and B at 0, and loop through the string given (can jump through in steps of 2), and check whether the points are for A or B, and then read the next position to determine how many points it is.
+Pretty straightforward, start totals for A and B at 0, and loop through the string given (can jump through in steps of 2), and check whether the points are for A or B, and then read the next position to determine how many points it is.

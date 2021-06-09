@@ -1,13 +1,13 @@
 # IsItHalloween.com
 
-    ID: isithalloween
+ID: isithalloween
 
-    Difficulty: 1.4
+Difficulty: 1.4
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this case, one can simply check for the two very specific cases, where if the input date is equal to "OCT 31" or "DEC 25", output "yup", else "nope".
+For this case, one can simply check for the two very specific cases, where if the input date is equal to "OCT 31" or "DEC 25", output "yup", else "nope".

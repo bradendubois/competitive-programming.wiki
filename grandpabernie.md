@@ -1,13 +1,13 @@
 # Grandpa Bernie
 
-    ID: grandpabernie
+ID: grandpabernie
 
-    Difficulty: 2.6
+Difficulty: 2.6
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, take in all the *n* trips, where a country is mapped to a list of years; push the given year onto the list for the given country. After this, simply sort all the years. Then, when given a year and trip number, the country's list of years should have index *i-1* correspond to the trip *i*.
+For this, take in all the *n* trips, where a country is mapped to a list of years; push the given year onto the list for the given country. After this, simply sort all the years. Then, when given a year and trip number, the country's list of years should have index *i-1* correspond to the trip *i*.

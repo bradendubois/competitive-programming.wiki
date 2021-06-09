@@ -1,13 +1,13 @@
 # Stopwatch
 
-    ID: stopwatch
+ID: stopwatch
 
-    Difficulty: 1.3
+Difficulty: 1.3
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, if the number of times recorded is odd, the stopwatch is still running. Otherwise, we can split the list of times into pairs and sum the difference between these times (the time running).
+For this, if the number of times recorded is odd, the stopwatch is still running. Otherwise, we can split the list of times into pairs and sum the difference between these times (the time running).

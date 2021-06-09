@@ -1,13 +1,13 @@
 # Last Factorial Digit
 
-    ID: lastfactorialdigit
+ID: lastfactorialdigit
 
-    Difficulty: 1.3
+Difficulty: 1.3
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\A basic for-loop or helper function can be used to calculate N!, but doing modulo division by 10 either way will get the last digit of that result.
+A basic for-loop or helper function can be used to calculate N!, but doing modulo division by 10 either way will get the last digit of that result.

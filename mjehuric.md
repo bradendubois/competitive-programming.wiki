@@ -1,13 +1,13 @@
 # Mjehuric
 
-    ID: mjehuric
+ID: mjehuric
 
-    Difficulty: 1.6
+Difficulty: 1.6
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\Take the array of numbers, and looping over the array until it is correctly ordered, if any position's value is less than the value of the position ahead, swap them and output the array; begin with the first position comparing with the second, and move ahead until the second-last position is compared with the last position.
+Take the array of numbers, and looping over the array until it is correctly ordered, if any position's value is less than the value of the position ahead, swap them and output the array; begin with the first position comparing with the second, and move ahead until the second-last position is compared with the last position.

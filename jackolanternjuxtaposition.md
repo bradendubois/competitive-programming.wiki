@@ -1,13 +1,13 @@
 # Jack-O'-Lantern Juxtaposition
 
-    ID: jackolanternjuxtaposition
+ID: jackolanternjuxtaposition
 
-    Difficulty: 1.2
+Difficulty: 1.2
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, just output the product of all three values *N*, *T*, *M*.
+For this, just output the product of all three values *N*, *T*, *M*.

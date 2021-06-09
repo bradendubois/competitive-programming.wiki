@@ -1,13 +1,13 @@
 # Stand on Zanzibar
 
-    ID: zanzibar
+ID: zanzibar
 
-    Difficulty: 1.4
+Difficulty: 1.4
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For each of the *T* cases, one starts a total at 0 and keeps a reference to the *current* and *previous* values along the line, updated each as one moves forward. If *current* is greater than 2 \* *previous*, that difference is added to the total.
+For each of the *T* cases, one starts a total at 0 and keeps a reference to the *current* and *previous* values along the line, updated each as one moves forward. If *current* is greater than 2 \* *previous*, that difference is added to the total.

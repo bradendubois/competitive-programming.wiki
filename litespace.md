@@ -1,13 +1,13 @@
 # Litespace
 
-    ID: litespace
+ID: litespace
 
-    Difficulty: 4.8
+Difficulty: 4.8
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, one needs to use a stack to store all the numbers, and build a parser that turns the TS*-formatted string into a number to be pushed. Reading through the string, one can simply follow the string and the respective paths it may lead to until the user has reached an actual litespace command.
+For this, one needs to use a stack to store all the numbers, and build a parser that turns the TS*-formatted string into a number to be pushed. Reading through the string, one can simply follow the string and the respective paths it may lead to until the user has reached an actual litespace command.

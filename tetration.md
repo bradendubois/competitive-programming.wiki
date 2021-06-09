@@ -1,13 +1,13 @@
 # Tetration
 
-    ID: tetration
+ID: tetration
 
-    Difficulty: 1.5
+Difficulty: 1.5
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\Simply raise *N* to the power of (1 / *N*).
+Simply raise *N* to the power of (1 / *N*).

@@ -1,16 +1,16 @@
 # Fantasy Draft
 
-    ID: fantasydraft
+ID: fantasydraft
 
-    Difficulty: 4.0
+Difficulty: 4.0
 
-    CPU Time: 3 seconds
+CPU Time: 3 seconds
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\This solution is not too difficult to understand the approach, but the implementation is a bit tricky.
+This solution is not too difficult to understand the approach, but the implementation is a bit tricky.
 
 Since there are *n* teams, and *k* players per team, there are *n* \* *k* players to be assigned, which may be
 fewer than the total *p* players that are available. Thus, we loop *k* times, and each time loop *n* times,

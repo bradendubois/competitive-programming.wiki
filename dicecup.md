@@ -1,13 +1,13 @@
 # Dice Cup
 
-    ID: dicecup
+ID: dicecup
 
-    Difficulty: 1.3
+Difficulty: 1.3
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\Skipping over some understandings of probabilities, a good takeaway from this problem is looking at the sample input/outputs and seeing the pattern, to be able to really understand what the actual problem is. One can see in the examples given that the numbers range from the lower number + 1, to the higher number + 1.
+Skipping over some understandings of probabilities, a good takeaway from this problem is looking at the sample input/outputs and seeing the pattern, to be able to really understand what the actual problem is. One can see in the examples given that the numbers range from the lower number + 1, to the higher number + 1.

@@ -1,13 +1,13 @@
 # Toilet Seat
 
-    ID: toilet
+ID: toilet
 
-    Difficulty: 2.3
+Difficulty: 2.3
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, keep a boolean for each of the three policies, and initialize them to whichever dicated by the first character in the line. Then, for each of the remaining lines, check whether the person desires the seat up, and then whether or not it *is* in each policy, and adding the appropriate number of swaps, and swapping the seat, if necessary.
+For this, keep a boolean for each of the three policies, and initialize them to whichever dicated by the first character in the line. Then, for each of the remaining lines, check whether the person desires the seat up, and then whether or not it *is* in each policy, and adding the appropriate number of swaps, and swapping the seat, if necessary.

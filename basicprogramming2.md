@@ -1,16 +1,16 @@
 # Basic Programming 2
 
-    ID: basicprogramming2
+ID: basicprogramming2
 
-    Difficulty: 3.4
+Difficulty: 3.4
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\Lots of little things; and doing them fast. For this, you may want the fastest data structures for each case, and handle each case separately.
+Lots of little things; and doing them fast. For this, you may want the fastest data structures for each case, and handle each case separately.
 
 ### Case 1
 

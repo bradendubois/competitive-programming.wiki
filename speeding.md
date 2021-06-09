@@ -1,13 +1,13 @@
 # Speeding
 
-    ID: speeding
+ID: speeding
 
-    Difficulty: 1.6
+Difficulty: 1.6
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, read in each (time, speed) pair. Check each adjacent pair, and take the distance travelled, d2 - d1, divided by the time, t2 - t1. The maximum of these ever found is the highest speed.
+For this, read in each (time, speed) pair. Check each adjacent pair, and take the distance travelled, d2 - d1, divided by the time, t2 - t1. The maximum of these ever found is the highest speed.

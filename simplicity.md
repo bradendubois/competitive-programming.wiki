@@ -1,13 +1,13 @@
 # Simplicity
 
-    ID: simplicity
+ID: simplicity
 
-    Difficulty: 2.9
+Difficulty: 2.9
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\For this, build a histogram of all the unique characters in the string; if there are only 1 or 2, output 0 and quit; otherwise, sort all the occurrences in ascending order, and total all but the highest 2, and output that number.
+For this, build a histogram of all the unique characters in the string; if there are only 1 or 2, output 0 and quit; otherwise, sort all the occurrences in ascending order, and total all but the highest 2, and output that number.

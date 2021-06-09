@@ -1,13 +1,13 @@
 # Simon Says
 
-    ID: simonsays
+ID: simonsays
 
-    Difficulty: 1.4
+Difficulty: 1.4
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\The ``Output`` section of the problem tells you all you need; just output the command for any command that begins with "Simons says".
+The ``Output`` section of the problem tells you all you need; just output the command for any command that begins with "Simons says".

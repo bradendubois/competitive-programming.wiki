@@ -1,13 +1,13 @@
 # Roaming Romans
 
-    ID: romans
+ID: romans
 
-    Difficulty: 1.5
+Difficulty: 1.5
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\This one is pretty straightforward, since the conversion factor is given, and one just needs to multiply that by the number given, and round it to the closest integer.
+This one is pretty straightforward, since the conversion factor is given, and one just needs to multiply that by the number given, and round it to the closest integer.

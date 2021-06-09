@@ -1,13 +1,13 @@
 # Echo Echo Echo
 
-    ID: echoechoecho
+ID: echoechoecho
 
-    Difficulty: 1.3
+Difficulty: 1.3
 
-    CPU Time: 1 second
+CPU Time: 1 second
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\Just read in the string, and print it back out 3 times.
+Just read in the string, and print it back out 3 times.

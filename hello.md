@@ -1,13 +1,13 @@
 # Hello World!
 
-    ID: hello
+ID: hello
 
-    Difficulty: 1.4
+Difficulty: 1.4
 
-    CPU Time: 5 seconds
+CPU Time: 5 seconds
 
-    Memory: 1024 MB
+Memory: 1024 MB
 
-    ## Solution
+## Solution
 
-\Hello World!
+Hello World!

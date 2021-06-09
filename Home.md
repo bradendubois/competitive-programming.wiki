@@ -2,10 +2,14 @@
 
 This wiki is automatically generated / updated when new solutions are added.
 
+Total Solutions: 289
+
+Total Score: 547.8
+
 ## Problems Solved
 
-| Name | ID | Difficulty | CPU Time | Memory Limit |
-| :-: | :-: | :-: | :-: | :-: |
+| Name | ID | Difficulty | CPU Time | Memory Limit | Solution |
+| :-: | :-: | :-: | :-: | :-: | :-: |
 | [10 Kinds of People](https://open.kattis.com/problems/10kindsofpeople) | 10kindsofpeople | 5.4 | 1 second | 1024 MB |
 | [Aaah!](https://open.kattis.com/problems/aaah) | aaah | 1.7 | 1 second | 1024 MB |
 | [ABC](https://open.kattis.com/problems/abc) | abc | 2.0 | 1 second | 1024 MB |

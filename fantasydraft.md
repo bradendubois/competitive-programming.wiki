@@ -1,16 +1,16 @@
-        # Fantasy Draft
-        
-        ID: fantasydraft
-        
-        Difficulty: 4.0
-        
-        CPU Time: 3 seconds
-        
-        Memory: 1024 MB
-        
-        ## Solution
-        
-        This solution is not too difficult to understand the approach, but the implementation is a bit tricky.
+# Fantasy Draft
+
+    ID: fantasydraft
+
+    Difficulty: 4.0
+
+    CPU Time: 3 seconds
+
+    Memory: 1024 MB
+
+    ## Solution
+
+\This solution is not too difficult to understand the approach, but the implementation is a bit tricky.
 
 Since there are *n* teams, and *k* players per team, there are *n* \* *k* players to be assigned, which may be
 fewer than the total *p* players that are available. Thus, we loop *k* times, and each time loop *n* times,
@@ -33,4 +33,4 @@ position and the player name to achieve much faster lookups.
 
 #### fantasydraft-icpc.py
 
-Included is the solution made during the 2019 ICPC! Python ``set``s saved us.        
+Included is the solution made during the 2019 ICPC! Python ``set``s saved us.

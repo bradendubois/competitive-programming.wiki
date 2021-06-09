@@ -1,13 +1,13 @@
-        # Kornislav
-        
-        ID: kornislav
-        
-        Difficulty: 1.5
-        
-        CPU Time: 1 second
-        
-        Memory: 1024 MB
-        
-        ## Solution
-        
-        Since the area must be enclosed, one can take the two largest numbers, and since the area must be enclosed, the smaller of the two will be the enclosed amount of that dimension of the rectangle. One repeats this with the two smallest numbers, and multiplies these two together. Effectively, this is the smallest number, and second-largest number.        
+# Kornislav
+
+    ID: kornislav
+
+    Difficulty: 1.5
+
+    CPU Time: 1 second
+
+    Memory: 1024 MB
+
+    ## Solution
+
+\Since the area must be enclosed, one can take the two largest numbers, and since the area must be enclosed, the smaller of the two will be the enclosed amount of that dimension of the rectangle. One repeats this with the two smallest numbers, and multiplies these two together. Effectively, this is the smallest number, and second-largest number.

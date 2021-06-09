@@ -1,16 +1,16 @@
-        # Basic Programming 2
-        
-        ID: basicprogramming2
-        
-        Difficulty: 3.4
-        
-        CPU Time: 1 second
-        
-        Memory: 1024 MB
-        
-        ## Solution
-        
-        Lots of little things; and doing them fast. For this, you may want the fastest data structures for each case, and handle each case separately.
+# Basic Programming 2
+
+    ID: basicprogramming2
+
+    Difficulty: 3.4
+
+    CPU Time: 1 second
+
+    Memory: 1024 MB
+
+    ## Solution
+
+\Lots of little things; and doing them fast. For this, you may want the fastest data structures for each case, and handle each case separately.
 
 ### Case 1
 
@@ -30,4 +30,4 @@ Use a vector and read in every number, sort the list, then just output the posit
 
 #### Case 5
 
-Use a vector, read in the numbers, sort the list, then iterate through and output a number if it's in that range.        
+Use a vector, read in the numbers, sort the list, then iterate through and output a number if it's in that range.

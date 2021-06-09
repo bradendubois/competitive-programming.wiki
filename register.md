@@ -1,16 +1,16 @@
-        # Primary Register
-        
-        ID: register
-        
-        Difficulty: 2.1
-        
-        CPU Time: 1 second
-        
-        Memory: 1024 MB
-        
-        ## Solution
-        
-        Since one can consider the registers to be similar to numbers with different bases, it 
+# Primary Register
+
+    ID: register
+
+    Difficulty: 2.1
+
+    CPU Time: 1 second
+
+    Memory: 1024 MB
+
+    ## Solution
+
+\Since one can consider the registers to be similar to numbers with different bases, it 
 can be difficult to find some way to sum them, or do something clever, so it's easiest
 to just add 1 to the set of registers, and handle the overflow, and keep doing this until
 all the registers are at their max capacity. Straightforward.
@@ -29,4 +29,4 @@ On the longest test case (all zeroes):
 | :-: | :-: | :-: |
 | real | 3.446s | 0.273s |
 | user | 3.418s | 0.272s |
-| sys  | 0.024s | 0.001s |        
+| sys  | 0.024s | 0.001s |

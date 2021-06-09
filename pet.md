@@ -1,13 +1,13 @@
-        # Pet
-        
-        ID: pet
-        
-        Difficulty: 1.3
-        
-        CPU Time: 1 second
-        
-        Memory: 1024 MB
-        
-        ## Solution
-        
-        Pretty straightforward approach, just read the lines from i = 1-5, and total that line, and if the total is the best seen so far, update the best seen to this total, and the contestant for this row to i, and at the end, output i and the best seen value.        
+# Pet
+
+    ID: pet
+
+    Difficulty: 1.3
+
+    CPU Time: 1 second
+
+    Memory: 1024 MB
+
+    ## Solution
+
+\Pretty straightforward approach, just read the lines from i = 1-5, and total that line, and if the total is the best seen so far, update the best seen to this total, and the contestant for this row to i, and at the end, output i and the best seen value.

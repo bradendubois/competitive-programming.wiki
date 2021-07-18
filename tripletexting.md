@@ -2,7 +2,7 @@
 
 ID: tripletexting
 
-Difficulty: 1.6
+Difficulty: 1.5
 
 CPU Time: 2 seconds
 

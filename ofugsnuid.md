@@ -2,7 +2,7 @@
 
 ID: ofugsnuid
 
-Difficulty: 1.2 - 1.4
+Difficulty: 1.2 - 1.5
 
 CPU Time: 1 second
 

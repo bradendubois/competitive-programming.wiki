@@ -2,7 +2,7 @@
 
 ID: areal
 
-Difficulty: 1.5
+Difficulty: 1.4
 
 CPU Time: 1 second
 

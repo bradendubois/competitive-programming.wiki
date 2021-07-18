@@ -2,7 +2,7 @@
 
 ID: piglatin
 
-Difficulty: 2.1
+Difficulty: 2.0
 
 CPU Time: 3 seconds
 

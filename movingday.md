@@ -2,7 +2,7 @@
 
 ID: movingday
 
-Difficulty: 2.7
+Difficulty: 2.8
 
 CPU Time: 1 second
 

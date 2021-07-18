@@ -2,7 +2,7 @@
 
 ID: doubleplusgood
 
-Difficulty: 2.7
+Difficulty: 2.6
 
 CPU Time: 2 seconds
 

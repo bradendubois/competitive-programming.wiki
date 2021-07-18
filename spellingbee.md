@@ -2,7 +2,7 @@
 
 ID: spellingbee
 
-Difficulty: 2.0
+Difficulty: 1.9
 
 CPU Time: 3 seconds
 

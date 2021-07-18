@@ -2,7 +2,7 @@
 
 ID: zebrasocelots
 
-Difficulty: 3.2
+Difficulty: 3.1
 
 CPU Time: 1 second
 

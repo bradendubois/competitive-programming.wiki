@@ -2,7 +2,7 @@
 
 ID: onechicken
 
-Difficulty: 2.2
+Difficulty: 2.0
 
 CPU Time: 1 second
 

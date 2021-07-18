@@ -2,7 +2,7 @@
 
 ID: anewalphabet
 
-Difficulty: 1.7
+Difficulty: 2.3
 
 CPU Time: 1 second
 

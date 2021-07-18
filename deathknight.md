@@ -2,7 +2,7 @@
 
 ID: deathknight
 
-Difficulty: 1.7
+Difficulty: 1.8
 
 CPU Time: 1 second
 

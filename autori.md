@@ -2,7 +2,7 @@
 
 ID: autori
 
-Difficulty: 1.8
+Difficulty: 1.5
 
 CPU Time: 1 second
 

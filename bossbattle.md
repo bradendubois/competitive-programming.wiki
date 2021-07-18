@@ -2,7 +2,7 @@
 
 ID: bossbattle
 
-Difficulty: 1.8
+Difficulty: 1.9
 
 CPU Time: 1 second
 

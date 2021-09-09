@@ -2,7 +2,7 @@
 
 ID: froshweek
 
-Difficulty: 5.1
+Difficulty: 5.2
 
 CPU Time: 3 seconds
 

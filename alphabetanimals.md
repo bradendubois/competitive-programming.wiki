@@ -2,7 +2,7 @@
 
 ID: alphabetanimals
 
-Difficulty: 3.5
+Difficulty: 6.3
 
 CPU Time: 2 seconds
 

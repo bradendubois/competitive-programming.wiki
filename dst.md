@@ -2,7 +2,7 @@
 
 ID: dst
 
-Difficulty: 2.2
+Difficulty: 2.1
 
 CPU Time: 1 second
 

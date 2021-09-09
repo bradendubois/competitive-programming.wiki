@@ -2,7 +2,7 @@
 
 ID: tiredterry
 
-Difficulty: 3.1
+Difficulty: 3.0
 
 CPU Time: 1 second
 

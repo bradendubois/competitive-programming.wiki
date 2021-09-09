@@ -2,7 +2,7 @@
 
 ID: basicprogramming2
 
-Difficulty: 3.3
+Difficulty: 3.1
 
 CPU Time: 1 second
 

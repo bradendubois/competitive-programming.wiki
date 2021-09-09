@@ -2,7 +2,7 @@
 
 ID: oddities
 
-Difficulty: 1.7
+Difficulty: 1.5
 
 CPU Time: 1 second
 

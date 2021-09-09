@@ -2,7 +2,7 @@
 
 ID: abc
 
-Difficulty: 2.1
+Difficulty: 1.9
 
 CPU Time: 1 second
 

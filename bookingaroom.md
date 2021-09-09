@@ -2,7 +2,7 @@
 
 ID: bookingaroom
 
-Difficulty: 1.9
+Difficulty: 1.8
 
 CPU Time: 1 second
 

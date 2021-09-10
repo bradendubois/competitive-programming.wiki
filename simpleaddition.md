@@ -2,7 +2,7 @@
 
 ID: simpleaddition
 
-Difficulty: 1.9
+Difficulty: 2.0
 
 CPU Time: 1 second
 

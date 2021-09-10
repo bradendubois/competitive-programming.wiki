@@ -10,4 +10,4 @@ Memory: 1024 MB
 
 ## Solution
 
-See my solution for **shoppinglisteasy**. This Python implementation is fast enough to pass both.
+See my solution for **shoppinglist**. This Python implementation is fast enough to pass both.

@@ -312,6 +312,6 @@ Total Solutions: 3
 
 | Problem # | ID | Solution |
 | :-: | :-: | :-: |
-| 3 | [largest-prime-factor](https://projecteuler.net/problem=3) | [.py](https://github.com/bradendubois/competitive-programming/blob/master/project-euler/003-largest-prime-factor/largest-prime-factor.py) |
+| 3 | [largest-prime-factor](https://projecteuler.net/problem=3) | [.rs](https://github.com/bradendubois/competitive-programming/blob/master/project-euler/003-largest-prime-factor/largest-prime-factor.rs) |
 | 2 | [even-fibonacci-numbers](https://projecteuler.net/problem=2) | [.py](https://github.com/bradendubois/competitive-programming/blob/master/project-euler/002-even-fibonacci-numbers/even-fibonacci-numbers.py) |
 | 1 | [multiples-of-3-or-5](https://projecteuler.net/problem=1) | [.py](https://github.com/bradendubois/competitive-programming/blob/master/project-euler/001-multiples-of-3-or-5/multiples-of-3-or-5.py) |

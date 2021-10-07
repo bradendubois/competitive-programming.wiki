@@ -2,7 +2,7 @@
 
 ID: anti11
 
-Difficulty: 2.5
+Difficulty: 2.6
 
 CPU Time: 1 second
 

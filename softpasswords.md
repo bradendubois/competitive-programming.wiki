@@ -2,7 +2,7 @@
 
 ID: softpasswords
 
-Difficulty: 2.2
+Difficulty: 2.5
 
 CPU Time: 1 second
 

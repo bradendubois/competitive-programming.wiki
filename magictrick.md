@@ -2,7 +2,7 @@
 
 ID: magictrick
 
-Difficulty: 1.3
+Difficulty: 1.4
 
 CPU Time: 1 second
 

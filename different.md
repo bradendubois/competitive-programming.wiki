@@ -2,7 +2,7 @@
 
 ID: different
 
-Difficulty: 2.4
+Difficulty: 2.5
 
 CPU Time: 1 second
 

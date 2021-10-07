@@ -2,7 +2,7 @@
 
 ID: towering
 
-Difficulty: 2.2
+Difficulty: 2.3
 
 CPU Time: 1 second
 

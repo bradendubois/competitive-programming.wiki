@@ -2,7 +2,7 @@
 
 ID: divideby100
 
-Difficulty: 4.5
+Difficulty: 4.4
 
 CPU Time: 1 second
 

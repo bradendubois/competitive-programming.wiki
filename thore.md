@@ -2,7 +2,7 @@
 
 ID: thore
 
-Difficulty: 5.3
+Difficulty: 5.2
 
 CPU Time: 1 second
 

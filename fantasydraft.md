@@ -2,7 +2,7 @@
 
 ID: fantasydraft
 
-Difficulty: 4.0
+Difficulty: 4.1
 
 CPU Time: 3 seconds
 

@@ -2,7 +2,7 @@
 
 ID: grandpabernie
 
-Difficulty: 2.6
+Difficulty: 2.8
 
 CPU Time: 1 second
 

@@ -2,7 +2,7 @@
 
 ID: hello
 
-Difficulty: 1.1
+Difficulty: 1.2
 
 CPU Time: 5 seconds
 

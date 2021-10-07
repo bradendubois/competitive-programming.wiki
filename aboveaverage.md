@@ -2,7 +2,7 @@
 
 ID: aboveaverage
 
-Difficulty: 1.9
+Difficulty: 2.2
 
 CPU Time: 1 second
 

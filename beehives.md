@@ -2,7 +2,7 @@
 
 ID: beehives
 
-Difficulty: 2.0
+Difficulty: 2.1
 
 CPU Time: 1 second
 

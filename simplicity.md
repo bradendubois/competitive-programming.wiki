@@ -2,7 +2,7 @@
 
 ID: simplicity
 
-Difficulty: 3.0
+Difficulty: 2.9
 
 CPU Time: 1 second
 

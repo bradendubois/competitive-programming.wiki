@@ -2,7 +2,7 @@
 
 ID: peragrams
 
-Difficulty: 1.8
+Difficulty: 1.6
 
 CPU Time: 1 second
 

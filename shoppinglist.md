@@ -2,7 +2,7 @@
 
 ID: shoppinglist
 
-Difficulty: 3.6
+Difficulty: 3.3
 
 CPU Time: 1 second
 

@@ -2,7 +2,7 @@
 
 ID: icpcteamselection
 
-Difficulty: 2.8
+Difficulty: 3.0
 
 CPU Time: 1 second
 

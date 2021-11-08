@@ -2,7 +2,7 @@
 
 ID: oddgnome
 
-Difficulty: 1.5
+Difficulty: 1.6
 
 CPU Time: 1 second
 

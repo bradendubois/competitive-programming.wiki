@@ -2,7 +2,7 @@
 
 ID: babelfish
 
-Difficulty: 2.4
+Difficulty: 2.6
 
 CPU Time: 3 seconds
 

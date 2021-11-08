@@ -2,7 +2,7 @@
 
 ID: firefly
 
-Difficulty: 3.6
+Difficulty: 3.7
 
 CPU Time: 1 second
 

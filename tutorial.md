@@ -2,7 +2,7 @@
 
 ID: tutorial
 
-Difficulty: 3.1
+Difficulty: 3.2
 
 CPU Time: 1 second
 

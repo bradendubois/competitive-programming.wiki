@@ -2,7 +2,7 @@
 
 ID: busnumbers
 
-Difficulty: 2.3
+Difficulty: 2.4
 
 CPU Time: 1 second
 

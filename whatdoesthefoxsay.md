@@ -2,7 +2,7 @@
 
 ID: whatdoesthefoxsay
 
-Difficulty: 2.1
+Difficulty: 2.3
 
 CPU Time: 1 second
 

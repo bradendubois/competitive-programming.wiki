@@ -2,7 +2,7 @@
 
 ID: litespace
 
-Difficulty: 4.8
+Difficulty: 4.9
 
 CPU Time: 1 second
 

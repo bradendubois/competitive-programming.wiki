@@ -2,7 +2,7 @@
 
 ID: lineup
 
-Difficulty: 2.3
+Difficulty: 2.1
 
 CPU Time: 1 second
 

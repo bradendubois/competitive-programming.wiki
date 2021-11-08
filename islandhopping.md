@@ -2,7 +2,7 @@
 
 ID: islandhopping
 
-Difficulty: 2.9
+Difficulty: 3.1
 
 CPU Time: 3 seconds
 

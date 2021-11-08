@@ -2,7 +2,7 @@
 
 ID: loowater
 
-Difficulty: 3.0
+Difficulty: 3.1
 
 CPU Time: 1 second
 

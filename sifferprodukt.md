@@ -2,7 +2,7 @@
 
 ID: sifferprodukt
 
-Difficulty: 1.6
+Difficulty: 2.0
 
 CPU Time: 1 second
 

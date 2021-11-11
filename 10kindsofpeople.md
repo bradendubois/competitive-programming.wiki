@@ -2,7 +2,7 @@
 
 ID: 10kindsofpeople
 
-Difficulty: 5.6
+Difficulty: 5.5
 
 CPU Time: 1 second
 

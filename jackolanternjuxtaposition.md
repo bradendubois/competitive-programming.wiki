@@ -2,7 +2,7 @@
 
 ID: jackolanternjuxtaposition
 
-Difficulty: 1.2
+Difficulty: 1.3
 
 CPU Time: 1 second
 

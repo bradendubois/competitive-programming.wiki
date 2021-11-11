@@ -2,7 +2,7 @@
 
 ID: volim
 
-Difficulty: 1.7
+Difficulty: 1.6
 
 CPU Time: 1 second
 

@@ -2,7 +2,7 @@
 
 ID: hothike
 
-Difficulty: 1.8
+Difficulty: 1.9
 
 CPU Time: 2 seconds
 

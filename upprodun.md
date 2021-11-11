@@ -2,7 +2,7 @@
 
 ID: upprodun
 
-Difficulty: 1.3 - 1.7
+Difficulty: 1.3 - 1.6
 
 CPU Time: 1 second
 

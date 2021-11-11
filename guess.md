@@ -2,7 +2,7 @@
 
 ID: guess
 
-Difficulty: 3.8
+Difficulty: 3.7
 
 CPU Time: 1 second
 

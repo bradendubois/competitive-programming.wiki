@@ -2,7 +2,7 @@
 
 ID: teque
 
-Difficulty: 4.0
+Difficulty: 3.9
 
 CPU Time: 2 seconds
 

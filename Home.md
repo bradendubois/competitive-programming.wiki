@@ -4,9 +4,9 @@ This wiki is automatically generated / updated when new solutions are added.
 
 ## Kattis
 
-Total Solutions: 295
+Total Solutions: 298
 
-Total Score: 561.4
+Total Score: 565.5000000000001
 
 ### Problems Solved
 
@@ -153,6 +153,7 @@ Total Score: 561.4
 | [Kemija](https://open.kattis.com/problems/kemija08) | kemija08 | 1.6 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/kemija08/kemija08.cpp) |
 | [Keywords](https://open.kattis.com/problems/keywords) | keywords | 2.3 | 2 seconds | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/keywords/keywords.cpp) |
 | [Kitten on a Tree](https://open.kattis.com/problems/kitten) | kitten | 1.8 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/kitten/kitten.cpp) |
+| [Knot Knowledge](https://open.kattis.com/problems/knotknowledge) | knotknowledge | 1.5 | 1 second | 1024 MB | [.py](https://github.com/bradendubois/competitive-programming/blob/master/kattis/knotknowledge/knotknowledge.py) |
 | [Kornislav](https://open.kattis.com/problems/kornislav) | kornislav | 1.5 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/kornislav/kornislav.cpp) |
 | [Križaljka](https://open.kattis.com/problems/krizaljka) | krizaljka | 1.8 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/krizaljka/krizaljka.cpp) |
 | [Ladder](https://open.kattis.com/problems/ladder) | ladder | 1.4 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/ladder/ladder.cpp) |
@@ -183,6 +184,7 @@ Total Score: 561.4
 | [I Hate The Number Nine](https://open.kattis.com/problems/nine) | nine | 3.3 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/nine/nine.cpp) |
 | [No Duplicates](https://open.kattis.com/problems/nodup) | nodup | 1.4 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/nodup/nodup.cpp) |
 | [Not Amused](https://open.kattis.com/problems/notamused) | notamused | 2.4 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/notamused/notamused.cpp) |
+| [N-sum](https://open.kattis.com/problems/nsum) | nsum | 1.3 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/nsum/nsum.cpp) |
 | [Number Fun](https://open.kattis.com/problems/numberfun) | numberfun | 1.4 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/numberfun/numberfun.cpp) |
 | [Odd Echo](https://open.kattis.com/problems/oddecho) | oddecho | 1.3 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/oddecho/oddecho.cpp) |
 | [Odd Gnome](https://open.kattis.com/problems/oddgnome) | oddgnome | 1.6 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/oddgnome/oddgnome.cpp) |
@@ -291,6 +293,7 @@ Total Score: 561.4
 | [Triple Texting](https://open.kattis.com/problems/tripletexting) | tripletexting | 1.6 | 2 seconds | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/tripletexting/tripletexting.cpp) |
 | [ICPC Tutorial](https://open.kattis.com/problems/tutorial) | tutorial | 3.2 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/tutorial/tutorial.cpp) |
 | [Take Two Stones](https://open.kattis.com/problems/twostones) | twostones | 1.3 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/twostones/twostones.cpp) |
+| [Two-sum](https://open.kattis.com/problems/twosum) | twosum | 1.3 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/twosum/twosum.cpp) |
 | [Unlock Pattern](https://open.kattis.com/problems/unlockpattern) | unlockpattern | 1.6 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/unlockpattern/unlockpattern.cpp) |
 | [Arrangement](https://open.kattis.com/problems/upprodun) | upprodun | 1.3 - 1.7 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/upprodun/upprodun.cpp) |
 | [Right-of-Way](https://open.kattis.com/problems/vajningsplikt) | vajningsplikt | 2.1 | 1 second | 1024 MB | [.cpp](https://github.com/bradendubois/competitive-programming/blob/master/kattis/vajningsplikt/vajningsplikt.cpp) |

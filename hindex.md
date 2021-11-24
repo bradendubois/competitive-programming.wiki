@@ -2,7 +2,7 @@
 
 ID: hindex
 
-Difficulty: 3.5
+Difficulty: 3.2
 
 CPU Time: 1 second
 

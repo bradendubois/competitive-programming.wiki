@@ -2,7 +2,7 @@
 
 ID: spavanac
 
-Difficulty: 1.4
+Difficulty: 1.5
 
 CPU Time: 1 second
 

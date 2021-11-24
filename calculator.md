@@ -2,7 +2,7 @@
 
 ID: calculator
 
-Difficulty: 3.3
+Difficulty: 3.2
 
 CPU Time: 1 second
 

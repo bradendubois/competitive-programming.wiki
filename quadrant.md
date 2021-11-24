@@ -2,7 +2,7 @@
 
 ID: quadrant
 
-Difficulty: 1.4
+Difficulty: 1.3
 
 CPU Time: 1 second
 

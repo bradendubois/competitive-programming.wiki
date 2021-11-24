@@ -2,7 +2,7 @@
 
 ID: speedlimit
 
-Difficulty: 1.6
+Difficulty: 1.5
 
 CPU Time: 1 second
 

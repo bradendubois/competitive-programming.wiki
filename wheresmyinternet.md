@@ -2,7 +2,7 @@
 
 ID: wheresmyinternet
 
-Difficulty: 3.4
+Difficulty: 3.2
 
 CPU Time: 1 second
 

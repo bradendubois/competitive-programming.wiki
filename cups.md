@@ -2,7 +2,7 @@
 
 ID: cups
 
-Difficulty: 1.8
+Difficulty: 1.7
 
 CPU Time: 1 second
 

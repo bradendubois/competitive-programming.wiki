@@ -2,7 +2,7 @@
 
 ID: averageseasy
 
-Difficulty: 2.6
+Difficulty: 2.7
 
 CPU Time: 1 second
 

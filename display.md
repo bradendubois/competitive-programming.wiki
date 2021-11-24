@@ -2,7 +2,7 @@
 
 ID: display
 
-Difficulty: 2.3
+Difficulty: 2.2
 
 CPU Time: 1 second
 
